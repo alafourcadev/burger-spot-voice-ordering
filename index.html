@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Burger Spot - Order your favorite meals with voice commands using AI technology" />
+    <meta name="keywords" content="restaurant, food ordering, voice ordering, AI, burgers, fast food" />
+    <meta property="og:title" content="Burger Spot - Voice Ordering Restaurant" />
+    <meta property="og:description" content="Order your favorite meals with voice commands" />
+    <meta property="og:type" content="website" />
+    <title>Burger Spot - Voice Ordering Restaurant</title>
+    
+    <!-- Favicon alternatives for better browser support -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    
+    <!-- Preconnect to external domains for better performance -->
+    <link rel="preconnect" href="https://api.openai.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    
+    <!-- Fallback for browsers without JavaScript -->
+    <noscript>
+      <style>
+        .no-js-message {
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          color: white;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          padding: 2rem;
+          font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        .no-js-message h1 {
+          font-size: 2rem;
+          margin-bottom: 1rem;
+        }
+      </style>
+      <div class="no-js-message">
+        <div>
+          <h1>JavaScript Required</h1>
+          <p>Please enable JavaScript in your browser to use Burger Spot's voice ordering system.</p>
+        </div>
+      </div>
+    </noscript>
+  </body>
+</html>
